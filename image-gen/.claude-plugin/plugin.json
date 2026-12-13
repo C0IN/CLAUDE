@@ -1,0 +1,6 @@
+{
+  "name": "image-gen",
+  "version": "0.1.0",
+  "description": "Génération d'images via l'API OpenAI Images (commande /image-gen:generate-image)",
+  "author": { "name": "gabin" }
+}
