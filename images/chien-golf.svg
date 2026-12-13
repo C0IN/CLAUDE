@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd0ff"/><stop offset="1" stop-color="#e6f6ff"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6cc24a"/><stop offset="1" stop-color="#3f9a34"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <circle cx="680" cy="90" r="45" fill="#ffe27a"/>
+  <g fill="#fff" opacity=".95">
+    <ellipse cx="150" cy="100" rx="60" ry="22"/><ellipse cx="190" cy="85" rx="40" ry="22"/><ellipse cx="115" cy="90" rx="35" ry="18"/>
+    <ellipse cx="460" cy="150" rx="50" ry="18"/><ellipse cx="490" cy="138" rx="32" ry="18"/>
+  </g>
+  <!-- collines -->
+  <ellipse cx="200" cy="470" rx="420" ry="130" fill="#58b043"/>
+  <rect y="440" width="800" height="160" fill="url(#grass)"/>
+  <ellipse cx="660" cy="470" rx="95" ry="14" fill="#7bd45a"/>
+  <!-- drapeau -->
+  <ellipse cx="660" cy="470" rx="22" ry="6" fill="#2b2b2b"/>
+  <line x1="660" y1="470" x2="660" y2="320" stroke="#eee" stroke-width="5"/>
+  <polygon points="662,322 720,342 662,362" fill="#e53935"/>
+  <!-- balle -->
+  <ellipse cx="520" cy="505" rx="14" ry="4" fill="#2e7d32" opacity=".6"/>
+  <circle cx="520" cy="496" r="11" fill="#fff" stroke="#ccc" stroke-width="1.5"/>
+
+  <!-- queue -->
+  <path d="M265 430 Q215 400 225 350" fill="none" stroke="#d9a35b" stroke-width="18" stroke-linecap="round"/>
+  <!-- pattes arrière -->
+  <ellipse cx="320" cy="500" rx="22" ry="62" fill="#d9a35b" transform="rotate(4 320 500)"/>
+  <ellipse cx="368" cy="500" rx="22" ry="62" fill="#d9a35b" transform="rotate(-4 368 500)"/>
+  <ellipse cx="312" cy="550" rx="34" ry="14" fill="#c48a43"/>
+  <ellipse cx="378" cy="550" rx="34" ry="14" fill="#c48a43"/>
+  <!-- corps -->
+  <ellipse cx="345" cy="400" rx="68" ry="95" fill="#e8b46a"/>
+  <ellipse cx="355" cy="415" rx="40" ry="68" fill="#f7dcae"/>
+  <!-- polo -->
+  <path d="M290 350 Q345 330 400 350 L405 420 Q345 440 285 420 Z" fill="#3b82f6"/>
+  <path d="M325 342 L345 372 L365 342" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+
+  <!-- club (derrière les bras) -->
+  <line x1="418" y1="395" x2="508" y2="488" stroke="#9aa5b1" stroke-width="7" stroke-linecap="round"/>
+  <path d="M500 484 L528 488 Q536 494 528 502 L506 500 Z" fill="#6b7480"/>
+  <!-- bras -->
+  <path d="M385 365 Q430 365 428 400" fill="none" stroke="#e8b46a" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="426" cy="398" r="13" fill="#c48a43"/>
+  <path d="M300 372 Q340 395 415 398" fill="none" stroke="#e8b46a" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="418" cy="397" r="13" fill="#c48a43"/>
+
+  <!-- tête -->
+  <ellipse cx="290" cy="262" rx="26" ry="52" fill="#a8672b" transform="rotate(18 290 262)"/>
+  <circle cx="345" cy="255" r="58" fill="#e8b46a"/>
+  <ellipse cx="400" cy="262" rx="26" ry="52" fill="#a8672b" transform="rotate(-18 400 262)"/>
+  <ellipse cx="372" cy="283" rx="38" ry="30" fill="#f7dcae"/>
+  <ellipse cx="385" cy="266" rx="13" ry="9" fill="#222"/>
+  <path d="M372 292 Q382 312 400 296" fill="none" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+  <path d="M383 300 Q388 322 398 304 Z" fill="#ef6f7e"/>
+  <!-- yeux -->
+  <circle cx="335" cy="240" r="9" fill="#fff"/><circle cx="338" cy="241" r="5" fill="#222"/>
+  <circle cx="367" cy="238" r="9" fill="#fff"/><circle cx="370" cy="239" r="5" fill="#222"/>
+  <path d="M322 224 Q335 217 346 224" fill="none" stroke="#a8672b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M356 221 Q369 214 380 221" fill="none" stroke="#a8672b" stroke-width="3" stroke-linecap="round"/>
+  <!-- casquette -->
+  <path d="M292 218 Q345 168 398 218 Z" fill="#e53935"/>
+  <path d="M385 214 Q440 212 448 226 Q420 232 388 226 Z" fill="#b71c1c"/>
+  <circle cx="345" cy="186" r="5" fill="#b71c1c"/>
+</svg>
